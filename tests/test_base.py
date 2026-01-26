@@ -1,10 +1,10 @@
 import pytest
 import numpy as np
-from pyoptbin.base import BaseBinning
+from pyoptbin.base import ContinuousBinning
 
 
 # --- MOCK CLASS ---
-class MockBinning(BaseBinning):
+class MockBinning(ContinuousBinning):
     def fit_manual(self, X, y, splits, sample_weight=None):
         X_clean, y_clean, w_clean, total_weight = self._prepare_data(
             X, y, sample_weight

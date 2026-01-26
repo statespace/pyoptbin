@@ -1,9 +1,9 @@
 import numpy as np
 from typing import Literal
-from .base import BaseBinning, BinTable
+from .base import ContinuousBinning, BinTable
 from ._pyoptbin import isotonic_regression, IsotonicOptions as _IsotonicOptions
 
-class IsotonicBinning(BaseBinning):
+class IsotonicBinning(ContinuousBinning):
     def __init__(self, 
                  monotonic: Literal["auto", "ascending", "descending"] = "auto", 
                  min_bin_size: int = 0, 

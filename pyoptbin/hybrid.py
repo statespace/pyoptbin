@@ -1,10 +1,10 @@
 import numpy as np
 from typing import Literal, List, Union
-from .base import BaseBinning
+from .base import ContinuousBinning
 from ._pyoptbin import cart_binning, CartOptions, isotonic_regression, IsotonicOptions
 
 
-class MonotonicTreeBinning(BaseBinning):
+class MonotonicTreeBinning(ContinuousBinning):
     def __init__(
         self,
         monotonic: Literal["auto", "ascending", "descending"] = "auto",

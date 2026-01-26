@@ -1,8 +1,8 @@
 import numpy as np
-from .base import BaseBinning
+from .base import ContinuousBinning
 from ._pyoptbin import cart_binning, CartOptions as _CartOptions
 
-class DecisionTreeBinning(BaseBinning):
+class DecisionTreeBinning(ContinuousBinning):
     def __init__(self, 
                  max_bins: int = 10,
                  min_bin_size: int = 5,
